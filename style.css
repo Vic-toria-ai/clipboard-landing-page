@@ -123,6 +123,9 @@ section {
   border-radius: 3rem;
   font-size: 14px;
 }
+.btn-set a:hover{
+  opacity: 0.7;
+}
 .ios {
   background-color: hsl(171, 66%, 44%);
 }
@@ -150,6 +153,9 @@ section {
 .footer-links a {
   text-decoration: none;
   color: hsl(201, 11%, 66%);
+}
+.footer-links a:hover{
+  opacity: 0.7;
 }
 .footer-icons {
   display: flex;
